@@ -17,3 +17,9 @@ sentry-sdk>=2.49.0
 psycopg2-binary>=2.9.11
 bcrypt>=4.2.1
 pydantic[email]
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
+httpx>=0.28.0
+aiosqlite>=0.20.0
